@@ -8,6 +8,6 @@ CMG is implemented in MATLAB, but will soon be offered in other languages. Find 
 
 
 
-
+<br> <br>
 **References:**
-I. Koutis, G. Miller, D. Tolliver: Combinatorial preconditioners and multilevel solvers for problems in computer vision and image processing, Computer Vision and Image Understanding, Volume 115, Issue 12
+_I. Koutis, G. Miller, D. Tolliver_: Combinatorial preconditioners and multilevel solvers for problems in computer vision and image processing, Computer Vision and Image Understanding, Volume 115, Issue 12
