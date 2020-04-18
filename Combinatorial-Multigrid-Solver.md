@@ -1,8 +1,8 @@
-**CMG: Combinatorial Multigrid** 
+### **CMG: Combinatorial Multigrid** 
 
-CMG is a linear system solver for symmetric diagonally dominant systems. 
+Combinatorial Multigrid is a linear system solver for symmetric diagonally dominant systems. 
 
-CMG is implemented in MATLAB, but will soon be offered in other languages. 
+CMG is implemented in MATLAB, but will soon be offered in other languages. Find and download the corresponding .zip file in the 'downloads' folder. 
 
 
 
