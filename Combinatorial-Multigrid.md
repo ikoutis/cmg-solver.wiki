@@ -4,6 +4,8 @@ Combinatorial Multigrid is a linear system solver for symmetric diagonally domin
 
 CMG is implemented in MATLAB, but will soon be offered in other languages. Find and download the corresponding .zip file [here](https://github.com/ikoutis/cmg-solver/tree/master/downloads).
 
+A **Julia** implementation has been co-authored by Bodhisatta Pramanik. It is hosted [here](https://github.com/bodhi91/CombinatorialMultigrid.jl).
+
 
 
 
