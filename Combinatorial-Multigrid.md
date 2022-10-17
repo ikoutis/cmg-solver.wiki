@@ -6,7 +6,7 @@ CMG is originally implemented in **MATLAB**. Find and download the corresponding
 
 A **Julia** implementation has been co-authored by Bodhisatta Pramanik. It is hosted [here](https://github.com/bodhi91/CombinatorialMultigrid.jl).
 
-This work has been supported by NSF grant CCF-#11490
+This work has been supported by NSF grant CCF-#1149048
 
 
 
